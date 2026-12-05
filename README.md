@@ -1,6 +1,6 @@
 <img src="banner_github.png" alt="GitHub banner" width="100%" />
 
-<h1 align="center">Hi, I'm Prem Chand 👋</h1>
+<h1 align="center">Prem Chand</h1>
 
 <p align="center">
   <b>Full-stack developer from India</b> building web apps, desktop tools, browser extensions and serverless cloud services.
@@ -12,10 +12,10 @@
 
 ## About me
 
-- 💻 Building web applications since **2022**, with a focus on full-stack development and UI/UX.
-- 🧩 I like working across the stack: **Next.js** front ends, **Java** desktop apps, **Chrome extensions**, **Android** apps and **AWS** serverless back ends.
-- 🔐 Currently exploring real-time networking and security: TLS 1.3, WebSockets and remote-desktop protocols.
-- 🤖 Shipping AI features with Amazon Rekognition, Claude Vision, Gemini and other LLM providers.
+- Building web applications since **2022**, with a focus on full-stack development and UI/UX.
+- I like working across the stack: **Next.js** front ends, **Java** desktop apps, **Chrome extensions**, **Android** apps and **AWS** serverless back ends.
+- Currently exploring real-time networking and security: TLS 1.3, WebSockets and remote-desktop protocols.
+- Shipping AI features with Amazon Rekognition, Claude Vision, Gemini and other LLM providers.
 
 ## Tech Stack
 
